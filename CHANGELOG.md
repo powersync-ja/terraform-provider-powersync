@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/powersync-ja/terraform-provider-powersync/compare/v0.1.3...v0.1.4) (2026-07-02)
+
+
+### Bug Fixes
+
+* update PowerSync dashboard link in documentation and README for clarity ([4565d57](https://github.com/powersync-ja/terraform-provider-powersync/commit/4565d57127bb02d04637619bc9d6ceec410142a5))
+
 ## [0.1.3](https://github.com/powersync-ja/terraform-provider-powersync/compare/v0.1.2...v0.1.3) (2026-06-25)
 
 
